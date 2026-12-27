@@ -1,0 +1,46 @@
+group,run,status,cells,cell_area_um2,utilization,die_area_um2,power_W,setup_ws_ns,hold_ws_ns,skew_setup_ns
+C_final_own_optimum,fin_chip_w16_area,OK 413s,3785,35946.9,0.0140858,5382400.0,0.00702105,2.72879,0.111474,0.0226952
+C_final_own_optimum,fin_chip_w16_speed,OK 479s,3612,38407.2,0.0150498,5382400.0,0.00615888,1.47751,0.0312291,0.0361374
+C_final_own_optimum,fin_core_w16_area,OK 227s,3754,34734.9,0.398435,109720,0.0010597,2.60714,0.183473,0.0150496
+C_final_own_optimum,fin_core_w16_speed,OK 378s,3543,36814.2,0.379508,121442,0.0009317,2.04925,0.144958,0.0136171
+C_final_own_optimum,fin_core_w32_area,OK 722s,13017,119248,0.368816,367127,0.00233253,4.68474,0.161512,0.0397126
+C_final_own_optimum,fin_core_w32_speed,OK 907s,11395,117415,0.359533,369433,0.0017302,6.49501,0.13907,0.0246259
+C_final_own_optimum,fin_core_w8_area,OK 118s,1241,11809.9,0.417886,42226.1,0.000360445,4.38134,0.126929,0.00879549
+C_final_own_optimum,fin_core_w8_speed,OK 144s,1069,11289.2,0.418201,40543.8,0.000350656,3.45548,0.17685,0.00871227
+D_final_100MHz_cadence_constraints,mac_core_final_w16,rc=0 runtime_s=176,3761,34796.6,0.399143,109720,0.00106041,1.00767,0.50464,0.0144585
+D_final_100MHz_cadence_constraints,mac_core_final_w32,rc=0 runtime_s=585,16182,149205,0.46147,367127,0.00415849,0.189063,0.512472,0.0344432
+D_final_100MHz_cadence_constraints,mac_core_final_w8,rc=0 runtime_s=105,1241,11809.9,0.417886,42226.1,0.000360625,2.55507,0.486384,0.0110569
+D_final_100MHz_cadence_constraints,mac_pads16_final_cad,rc=0 runtime_s=276,4840,45971.5,0.0145384,6250000.0,0.00726763,1.56307,0.734936,0.0243776
+E_density,chip_die2320,OK 339s,4720,43995.6,0.0172396,5382400.0,0.00720852,1.60295,0.770162,0.0315759
+E_density,chip_die2362,OK 339s,4703,44133.5,0.0164256,5579040.0,0.00721589,1.54232,0.744833,0.0288342
+E_density,dens_core_u40,OK 211s,3761,34796.6,0.399143,109720,0.00106041,1.00767,0.50464,0.0144585
+E_density,dens_core_u50,OK 230s,3760,34591.5,0.50146,89979,0.000999264,1.17343,0.508528,0.0121605
+E_density,dens_core_u60,OK 235s,3760,34593.4,0.60166,76662.5,0.000992406,1.04748,0.504202,0.0129135
+E_density,dens_core_u70,OK 298s,3756,34564.3,0.70634,67047.3,0.000992147,0.997222,0.507952,0.0170489
+E_density,dens_core_u75,OK 389s,3763,34611.5,0.756984,63171.8,0.000993904,1.03052,0.51466,0.0133455
+E_density,dens_core_u80,OK 349s,3761,34591.5,0.796865,59768,0.000993402,0.990555,0.509054,0.0179655
+E_density,dens_core_u85,OK 385s,3759,34577,0.852052,56748.8,0.000996404,1.022,0.504989,0.013455
+E_density,dens_core_u86,FAIL rc=2 10s,,,,,,,,
+E_density,dens_core_u87,FAIL rc=2 10s,,,,,,,,
+E_density,dens_core_u88,FAIL rc=2 9s,,,,,,,,
+E_density,dens_core_u88_p0,FAIL rc=2 9s,,,,,,,,
+E_density,dens_core_u90,FAIL rc=2 9s,,,,,,,,
+E_density,dens_core_u90_p0,FAIL rc=2 9s,,,,,,,,
+E_density,dens_core_u92,FAIL rc=2 9s,,,,,,,,
+E_density,dens_core_u92_p0,FAIL rc=2 9s,,,,,,,,
+E_density,dens_core_u95,FAIL rc=2 8s,,,,,,,,
+E_density,dens_core_u95_p0,FAIL rc=2 7s,,,,,,,,
+E_density,dens_pads_u20,OK 237s,4174,39279.9,0.217674,5760000.0,0.00704244,1.64811,0.593876,0.0200581
+E_density,dens_pads_u2320,FAIL rc=2 8s,,,,,,,,
+E_density,dens_pads_u2362,FAIL rc=2 8s,,,,,,,,
+E_density,dens_pads_u40,OK 341s,3909,37157.1,0.412783,5760000.0,0.00696968,1.72977,0.541619,0.0235051
+E_density,dens_pads_u60,OK 253s,3862,36728.9,0.608263,5760000.0,0.00694424,1.38667,0.52948,0.0244671
+E_density,dens_pads_u85,OK 568s,3865,36431.3,0.881044,5760000.0,0.00688855,1.14891,0.53719,0.0285263
+F_superseded_strict_rule/final_runs,fin_chip_w16_area,OK 601s,4267,43661.7,0.0171088,5382400.0,0.00849506,-2.05535,-0.122753,0.0660816
+F_superseded_strict_rule/final_runs,fin_chip_w16_speed,OK 616s,3639,38532.4,0.0150989,5382400.0,0.00616186,2.46149,0.0388317,0.0275461
+F_superseded_strict_rule/final_runs,fin_core_w16_area,OK 245s,3753,34727.6,0.398352,109720,0.00106092,1.99045,0.189707,0.017636
+F_superseded_strict_rule/final_runs,fin_core_w16_speed,OK 449s,3545,36828.7,0.379657,121442,0.000931714,2.08842,0.148425,0.0184461
+F_superseded_strict_rule/final_runs,fin_core_w32_area,OK 791s,13015,119250,0.368822,367127,0.00233278,2.62325,0.522592,0.0334846
+F_superseded_strict_rule/final_runs,fin_core_w32_speed,OK 1094s,11393,117401,0.359488,369433,0.00172209,6.56245,0.145755,0.0237584
+F_superseded_strict_rule/final_runs,fin_core_w8_area,OK 167s,1240,11802.7,0.41763,42226.1,0.000360456,1.63525,0.490987,0.0118423
+F_superseded_strict_rule/final_runs,fin_core_w8_speed,OK 210s,1062,11238.4,0.416319,40543.8,0.000351753,1.40064,0.535859,0.0116359

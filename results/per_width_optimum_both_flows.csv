@@ -1,0 +1,12 @@
+width,flow,mapping,clock_ns,input_delay_ns,output_delay_ns,synth_cells,final_cells,cell_area_um2,power_mW,setup_slack_ns,hold_slack_ns,clock_skew_ps,utilization_pct,stage
+8,Cadence Genus 45nm,high effort,5,0.5,3.7,318,,764,0.078052,0.164,,,,post-synthesis
+8,OpenROAD IHP SG13G2 130nm slow,ABC speed,10,0.1,0.1,997,1069,11289.2,0.350656,3.455,0.177,8.7,41.8,post-route core
+8,OpenROAD IHP SG13G2 130nm slow,ABC area,10,0.1,0.1,1172,1241,11809.9,0.360445,4.381,0.127,8.8,41.8,post-route core
+16,Cadence Genus 45nm,high effort,10,2.0,0.1,778,,1954.94,,,,,,post-synthesis (paper)
+16,OpenROAD IHP SG13G2 130nm slow,ABC speed,12,0.12,0.12,3663,3543,36814.2,0.9317,2.049,0.145,13.6,38.0,post-route core
+16,OpenROAD IHP SG13G2 130nm slow,ABC area,10,0.1,0.1,3652,3754,34734.9,1.0597,2.607,0.183,15.0,39.8,post-route core
+16,OpenROAD chip (83 pads; die 2320 um),ABC speed,12,0.12,0.12,3701,3612,38407.2,6.15888,1.478,0.031,36.1,1.5,post-route chip
+16,OpenROAD chip (83 pads; die 2320 um),ABC area,10,0.1,0.1,3705,3785,35946.9,7.02105,2.729,0.111,22.7,1.4,post-route chip (paper Table III)
+32,Cadence Genus 45nm,high effort,20,0.2,0.2,2148,,5756,0.315483,5.368,,,,post-synthesis
+32,OpenROAD IHP SG13G2 130nm slow,ABC speed,20,0.2,0.2,12216,11395,117415,1.7302,6.495,0.139,24.6,36.0,post-route core
+32,OpenROAD IHP SG13G2 130nm slow,ABC area,15,0.15,0.15,13201,13017,119248,2.33253,4.685,0.162,39.7,36.9,post-route core

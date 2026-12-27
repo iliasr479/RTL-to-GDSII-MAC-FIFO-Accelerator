@@ -1,0 +1,12 @@
+metric,cadence,openroad
+target_frequency,100 MHz,100 MHz
+input_output_delay,2 / 0.1 ns,0.1 / 0.1 ns
+mapped_cells,778,3652 (mac_unit core; chip-level synthesis 3705)
+die_size,47 x 47 um,2320 x 2320 um (pad-limited)
+core_utilization,94.547%,1.4% chip / 85.2% core-only
+clock_insertion_delay,1.5 ns,1.07 ns
+clock_skew,20 ps,23 ps
+hold_slack,0.084 ns,0.111 ns
+setup_slack,0.001 ns,2.729 ns
+drc_violations,0,0
+runtime_rtl_to_gds,~1.5 hr,413 s (~7 min)

@@ -1,0 +1,4 @@
+width,ACC_W,effort,clock_period_ns,freq_MHz,input_delay_ns,output_delay_ns,cells,cell_area_um2,leakage_uW,dynamic_uW,total_power_uW,setup_slack_ps,source
+8,24,high,5,200,0.5,3.7,318,764,16.552e-3,78.035582,78.052134,164,synth_8bit_opt/reports_final (Genus 16.13)
+16,40,high,10,100,2.0,0.1,778,1954.94,,,,,paper Sec. V-C (unchanged; final Innovus cell area 2011.99 um2)
+32,72,high,20,50,0.2,0.2,2148,5756,121.129e-3,315.361861,315.482991,5368,synth_32bit_opt/reports_final (Genus 16.13)
