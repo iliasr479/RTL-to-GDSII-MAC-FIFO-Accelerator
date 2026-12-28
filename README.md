@@ -52,6 +52,8 @@ The densest open-source core, without its pad ring:
 
 The full data, including every sweep run and its reports, is on [Mendeley Data](https://doi.org/10.17632/9h996rshsm.2). The Cadence process kit is not included, because it has its own license.
 
+The 16-bit FIFO and the functional coverage runs were also done in Cadence. Those files are not included here.
+
 ## Run the open-source flow
 
 1. Install [OpenROAD-flow-scripts](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts) with its Docker image.
