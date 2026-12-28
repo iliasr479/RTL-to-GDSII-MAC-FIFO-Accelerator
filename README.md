@@ -74,4 +74,6 @@ The work began as a course project for EEE 468, VLSI Laboratory, BUET, which als
 
 ## License
 
-The design files, scripts and data here come from the Mendeley dataset above, shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit the authors when you use them.
+The design files, scripts and data here come from the Mendeley dataset above, shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse them if you credit the authors, link to the license and say what you changed.
+
+**A request:** please tell Ilias Ahmad before you use this work, by [opening an issue](https://github.com/iliasr479/RTL-to-GDSII-MAC-FIFO-Accelerator/issues) here. This is a courtesy, not a condition of the license.
